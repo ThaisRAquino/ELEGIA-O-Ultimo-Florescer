@@ -1,0 +1,35 @@
+# Unity: pastas geradas automaticamente (não vão para o GitHub)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# jogo exportado: vai como .zip na página de Releases
+/[Bb]uild/
+/[Bb]uilds/
+
+# arquivos do Visual Studio / Rider
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.suo
+*.userprefs
+
+# prints soltos (os escolhidos ficam em docs/prints)
+/Prints/
+
+# rascunhos
+/_descartar/
+
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini
